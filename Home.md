@@ -1,4 +1,10 @@
-Welcome to the my-app wiki!
+Welcome to the n8walter.github.io wiki!
+
+This is a site running off of gh-pages, more info here for setup -> https://github.com/gitname/react-gh-pages
+I converted this site to a user site (as opposed to a project site) 
+
+
+
 
 
 ## Running locally
