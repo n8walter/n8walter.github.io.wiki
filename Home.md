@@ -3,5 +3,14 @@ Welcome to the my-app wiki!
 
 ## Running locally
 
-* pull down gh-pages for production, main for current main branch
+* pull down master for what should be production code
 * run 'npm start'
+
+
+
+
+## Deploying to Production - > https://dev.to/yuribenjamin/how-to-deploy-react-app-in-github-pages-2a1f
+* Only create production deployment builds off of master. 
+* pull the most recent code
+* run 'npm run build'
+* so far I have only successfully deployed from Git Bash Terminal
