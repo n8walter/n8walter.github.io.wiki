@@ -18,5 +18,5 @@ I converted this site to a user site (as opposed to a project site)
 ## Deploying to Production - > https://dev.to/yuribenjamin/how-to-deploy-react-app-in-github-pages-2a1f
 * Only create production deployment builds off of master. 
 * pull the most recent code
-* run 'npm run build'
+* run 'npm run build' then 'npm run deploy'
 * so far I have only successfully deployed from Git Bash Terminal
